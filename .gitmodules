@@ -4,4 +4,4 @@
 	branch = HEAD
 [submodule "clustGLMM"]
 	path = clustGLMM
-	url = https://github.com/cran/clustGLMM
+	url = https://github.com/vavrajan/clustglmm
